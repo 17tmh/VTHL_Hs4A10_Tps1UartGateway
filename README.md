@@ -1,5 +1,8 @@
 # Hs4A10TpsUart
 
+This firmware turns STM32 (on HS4-A10) into a gateway between RS232-terminal and TPS-1.
+It is used for communication with the TPS-1 bootloader.
+
 ## Flashing to STM32/HS4-A10 (on Win10)
 
 - Connect Segger J-Link
@@ -7,9 +10,6 @@
 - Select Device: STM32F427IG
 - Open binary file `Debug/Hs4A10TpsUart.bin`
 - Flash to 0x08000000
-
-This firmware turns STM32 (on HS4-A10) into a gateway between RS232-terminal and TPS-1.
-It is used for communication with the TPS-1 bootloader.
 
 ## How to use
 
