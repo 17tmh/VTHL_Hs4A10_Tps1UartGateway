@@ -3,6 +3,8 @@
 This firmware turns STM32 (on HS4-A10) into a gateway between RS232-terminal and TPS-1.
 It is used for communication with the TPS-1 bootloader.
 
+<img src="/images/20210511_164056.jpg"/>
+
 ## Flashing to STM32/HS4-A10 (on Win10)
 
 - Connect Segger J-Link
