@@ -1,0 +1,2 @@
+tps.c:13:6:tps_init	8	static
+tps.c:25:13:initReset	32	static

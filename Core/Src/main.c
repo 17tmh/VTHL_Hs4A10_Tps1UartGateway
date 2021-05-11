@@ -23,7 +23,8 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "tps.h"
+#include "string.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -115,14 +116,42 @@ HAL_GPIO_WritePin(DAC2_GPIO_Port, DAC2_Pin, 0);
   }
 
 
+char text0[] = "\n\r";
+char text1[] = "***************************************************************************************\n\r";
+char text2[] = "This firmware turns STM32 (on HS4-A10) into a gateway between RS232-terminal and TPS-1.\n\r";
+char text3[] = "It is used for communication with the TPS-1 bootloader.\n\r";
+char text4[] = "\n\r";
+char text5[] = "Everything entered in this terminal is forwarded to TPS-1.\n\r";
+char text6[] = "Everything printed below the next line comes from TPS-1.\n\r";
+char text7[] = "***************************************************************************************\n\r";
+
+HAL_UART_Transmit(&huart8, (uint8_t*)text0 , strlen(text0), 100);
+HAL_UART_Transmit(&huart8, (uint8_t*)text1 , strlen(text1), 100);
+HAL_UART_Transmit(&huart8, (uint8_t*)text2 , strlen(text2), 100);
+HAL_UART_Transmit(&huart8, (uint8_t*)text3 , strlen(text3), 100);
+HAL_UART_Transmit(&huart8, (uint8_t*)text4 , strlen(text4), 100);
+HAL_UART_Transmit(&huart8, (uint8_t*)text5 , strlen(text5), 100);
+HAL_UART_Transmit(&huart8, (uint8_t*)text6 , strlen(text6), 100);
+HAL_UART_Transmit(&huart8, (uint8_t*)text7 , strlen(text7), 100);
+
+tps_init();
+
+uint8_t buffer;
   /* USER CODE END 2 */
  
- 
-
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
+	  if(HAL_OK == HAL_UART_Receive(&huart3, &buffer, 1, 0))
+	  {
+		  HAL_UART_Transmit(&huart8, &buffer, 1, 0);
+	  }
+
+	  if(HAL_OK == HAL_UART_Receive(&huart8, &buffer, 1, 0))
+	  {
+		  HAL_UART_Transmit(&huart3, &buffer, 1, 0);
+	  }
 
 
     /* USER CODE END WHILE */
