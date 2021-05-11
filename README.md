@@ -19,4 +19,4 @@ After that the output from TPS-1 is shown. The bootloader welcome looks like tha
 
 ![alt text](https://github.com/17tmh/Hs4A10TpsUart/blob/master/images/04.PNG?raw=true)
 
-<img src="/images/04.PNG" alt="My cool logo"/>
+<img src="/images/042.PNG" alt="My cool logo"/>
