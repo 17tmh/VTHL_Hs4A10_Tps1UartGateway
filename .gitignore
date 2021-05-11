@@ -1,13 +1,9 @@
 /.settings
-.cproject
-.project
-*.bak
-*.bat
-
 *.o
 *.d
-
 *.bin
 *.elf
 *.hex
 *.map
+*.list
+*.su
