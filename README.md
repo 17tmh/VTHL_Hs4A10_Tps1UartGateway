@@ -19,7 +19,11 @@ After that the output from TPS-1 is shown. The bootloader welcome looks like tha
 
 ## Flashing to STM32/HS4-A10 (on Win10)
 
-
+- Connect Segger J-Link
+- Open J-Flash or J-Flash-Lite
+- Select Device: STM32F427IG
+- Open `Hs4A10TpsUart.bin`
+- Flash to 0x08000000
 
 ## Rebuilding (on Win10)
 
@@ -45,8 +49,8 @@ Steps for importing/building in standard eclipse:
 <img src="/images/08.PNG">
 
 - Attention: Building fails with VTHL-toolchain `ygcc4.7.2` and `ymake3.81_64`
-- Building works with later tools like `gcc-arm-none-eabi-7-2018-q2-update-win32` and `msys64`
-- Again: At this point the makefile must be changed to inhibit self-deletion with `make clean`.
+- Building works with more current tools like `gcc-arm-none-eabi-7-2018-q2-update-win32` and `msys64`
+- Again: At this point the makefile must be changed to inhibit self-deletion with `make clean`
 
 
 
