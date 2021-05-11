@@ -5,5 +5,4 @@
 *.elf
 *.hex
 *.map
-*.list
 *.su
