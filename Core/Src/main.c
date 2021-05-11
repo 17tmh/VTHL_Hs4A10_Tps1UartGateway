@@ -95,6 +95,26 @@ int main(void)
   MX_USART3_UART_Init();
   /* USER CODE BEGIN 2 */
 
+  // OFF
+HAL_GPIO_WritePin(DAC1_GPIO_Port, DAC1_Pin, 0);
+HAL_GPIO_WritePin(DAC2_GPIO_Port, DAC2_Pin, 0);
+
+  /* Blink  BLINK_X_TIMES */
+#define BLINK_X_TIMES 3
+#define BLINK_WAIT_TIME 100
+  for(uint32_t i = 0; i < BLINK_X_TIMES; i++)
+  {
+	  // ON
+	  HAL_GPIO_TogglePin(DAC1_GPIO_Port, DAC1_Pin);
+	  HAL_GPIO_TogglePin(DAC2_GPIO_Port, DAC2_Pin);
+	  HAL_Delay(BLINK_WAIT_TIME);
+	  // OFF
+	  HAL_GPIO_TogglePin(DAC1_GPIO_Port, DAC1_Pin);
+	  HAL_GPIO_TogglePin(DAC2_GPIO_Port, DAC2_Pin);
+	  HAL_Delay(BLINK_WAIT_TIME);
+  }
+
+
   /* USER CODE END 2 */
  
  
@@ -103,9 +123,7 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-	  HAL_GPIO_TogglePin(DAC1_GPIO_Port, DAC1_Pin);
-	  HAL_GPIO_TogglePin(DAC2_GPIO_Port, DAC2_Pin);
-	  HAL_Delay(100);
+
 
     /* USER CODE END WHILE */
 
