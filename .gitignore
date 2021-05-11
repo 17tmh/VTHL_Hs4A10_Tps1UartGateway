@@ -1,7 +1,6 @@
 /.settings
 *.o
 *.d
-*.bin
 *.elf
 *.hex
 *.map
