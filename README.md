@@ -22,7 +22,7 @@ After that the output from TPS-1 is shown. The bootloader welcome looks like tha
 - Connect Segger J-Link
 - Open J-Flash or J-Flash-Lite
 - Select Device: STM32F427IG
-- Open `Hs4A10TpsUart.bin`
+- Open binary file `Debug/Hs4A10TpsUart.bin`
 - Flash to 0x08000000
 
 ## Rebuilding (on Win10)
