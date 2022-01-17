@@ -1,7 +1,7 @@
+Debug/
+Build/
 /.settings
-*.o
-*.d
-*.elf
-*.hex
-*.map
-*.su
+Hs4A10TpsUart.elf
+Hs4A10TpsUart.hex
+Hs4A10TpsUart.map
+Hs4A10TpsUart.bin
