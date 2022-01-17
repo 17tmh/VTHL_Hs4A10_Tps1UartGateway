@@ -1,0 +1,46 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "make -j all",
+            "type": "shell",
+            "command": "make -j all",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher":"$gcc"
+        },
+        {
+            "label": "make clean",
+            "type": "shell",
+            "command": "make clean"
+        },
+        {
+            "label": "flash auto",
+            "type": "shell",
+            "command": "JFlash.exe",
+            "args": [
+                "-openprj\"${workspaceFolder}/jflash_stm32f427ig.jflash\"", // Open project
+                "-open\"${workspaceFolder}/Hs4A10TpsUart.hex\"", // Open data file
+                "-auto", // Erases, programs and verifies target
+                "-startapp", // Starts target application
+                "-min", // Start JFlash minimized
+                "-exit" // Terminate application aut
+            ]
+        },
+        {
+            "label": "flash erasechip",
+            "type": "shell",
+            "command": "JFlash.exe",
+            "args": [
+                "-openprj\"${workspaceFolder}/jflash_stm32f427ig.jflash\"", // Open project
+                "-erasechip", // Erases entire flash chip
+                "-min", // Start JFlash minimized
+                "-exit" // Terminate application aut
+            ]
+        }
+    ]
+}
