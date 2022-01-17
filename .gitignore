@@ -2,6 +2,6 @@ Debug/
 Build/
 /.settings
 Hs4A10TpsUart.elf
-Hs4A10TpsUart.hex
+# Hs4A10TpsUart.hex
 Hs4A10TpsUart.map
 Hs4A10TpsUart.bin
