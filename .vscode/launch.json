@@ -16,7 +16,8 @@
             "cwd": "${workspaceFolder}",
             "gdbPath": "${env:PORTABLEAPPS}/gcc-arm-none-eabi-10-2020-q4-major/bin/arm-none-eabi-gdb.exe",
             "debuggerArgs": [],
-            "breakAfterReset": true
+            "breakAfterReset": true,
+            "svdFile": "${workspaceFolder}/STM32F427.svd"
             // "runToEntryPoint": "main"
         }
     ]
