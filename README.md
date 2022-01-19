@@ -1,4 +1,4 @@
-# Hs4A10TpsUart
+# Hs4A10Tps1Uart
 
 This firmware turns STM32F427IG on HS4-A10 into a gateway between RS232 connector X4 and the UART-Interface of TPS-1 (Profinet-Chip). It is used for communication with the TPS-1 bootloader during the initialization process for Profinet modules.
 
