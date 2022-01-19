@@ -1,33 +1,33 @@
 # Hs4A10TpsUart
 
-This firmware turns STM32 (on HS4-A10) into a gateway between RS232-terminal and TPS-1.
-It is used for communication with the TPS-1 bootloader.
+This firmware turns STM32F427IG on HS4-A10 into a gateway between RS232 connector X4 and the UART-Interface of TPS-1 (Profinet-Chip). It is used for communication with the TPS-1 bootloader during the initialization process for Profinet modules.
 
 ![missing](./images/20210511_164056.jpg)
 
 ## Build
 
-Use environment variables:
+For easiest use with VS Code please set the following environment variables and provide the executables.
 - Buildtools (make,...): `${env:PORTABLEAPPS}/msys64/usr/bin`
 - Toolchain (gcc, gdb, ...):  `${env:PORTABLEAPPS}/gcc-arm-none-eabi-10-2020-q4-major/bin`
-- Flashing (): `${env:JLINK}`
+- Flashing (JFlash): `${env:JLINK}`
 
-Commands:
+Terminal commands:
 - make -j all
 - make clean
-- Tasks:
-    - make all
-    - make clean
-    - flash erasechip
-    - flash auto
+
+VS Code tasks
+- make all
+- make clean
+- flash erasechip
+- flash auto
 
 ## How to use
 
-Configuration for the terminal:
+Configuration for serial terminal:
 
 ![missing](./images/02.PNG)
 
-On startup the pins DAC1 (PA4) and DAC2 (PA5) of HS4-A10 are toggled three time. After that a welcome message is sent to the terminal.
+On startup the pins DAC1 (PA4) and DAC2 (PA5) of HS4-A10 light up three times. After that a welcome message is sent to the terminal.
 
 ![missing](./images/03.PNG)
 
