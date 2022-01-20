@@ -116,14 +116,14 @@ HAL_GPIO_WritePin(DAC2_GPIO_Port, DAC2_Pin, 0);
   }
 
 
-char text0[] = "\n\r";
-char text1[] = "***************************************************************************************\n\r";
-char text2[] = "This firmware turns STM32 (on HS4-A10) into a gateway between RS232-terminal and TPS-1.\n\r";
-char text3[] = "It is used for communication with the TPS-1 bootloader.\n\r";
-char text4[] = "\n\r";
-char text5[] = "Everything entered in this terminal is forwarded to TPS-1.\n\r";
-char text6[] = "Everything printed below the next line comes from TPS-1.\n\r";
-char text7[] = "***************************************************************************************\n\r";
+char text0[] = "\r\n";
+char text1[] = "***************************************************************************************\r\n";
+char text2[] = "This firmware turns STM32 (on HS4-A10) into a gateway between RS232-terminal and TPS-1.\r\n";
+char text3[] = "It is used for communication with the TPS-1 bootloader.\r\n";
+char text4[] = "\r\n";
+char text5[] = "Everything entered in this terminal is forwarded to TPS-1.\r\n";
+char text6[] = "Everything printed below the next line comes from TPS-1.\r\n";
+char text7[] = "***************************************************************************************\r\n";
 
 HAL_UART_Transmit(&huart8, (uint8_t*)text0 , strlen(text0), 100);
 HAL_UART_Transmit(&huart8, (uint8_t*)text1 , strlen(text1), 100);
