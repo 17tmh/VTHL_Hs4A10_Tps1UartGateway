@@ -1,7 +1,12 @@
 Debug/
 Build/
 /.settings
-Hs4A10TpsUart.elf
-Hs4A10TpsUart.hex
-Hs4A10TpsUart.map
-Hs4A10TpsUart.bin
+
+# Created when debugging whith VSCode, but emty...
+.cortex-debug.peripherals.state.json
+
+# Comment out in release:
+*.map
+*.elf
+*.bin
+*.hex

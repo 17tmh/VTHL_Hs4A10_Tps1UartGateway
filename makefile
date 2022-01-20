@@ -2,7 +2,7 @@ CC := arm-none-eabi-gcc
 AS := arm-none-eabi-gcc -x assembler-with-cpp
 
 BUILDFOLDER := Build
-TARGET := Hs4A10TpsUart
+TARGET := Hs4A10_Tps1UartGateway
 
 C_SOURCES := \
 Drivers/STM32F4xx_HAL_Driver/Src\stm32f4xx_hal_uart.c \

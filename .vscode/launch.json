@@ -8,7 +8,7 @@
             "name": "(gdb) Starten",
             "type": "cortex-debug",
             "request": "launch",
-            "executable": "Hs4A10TpsUart.elf",
+            "executable": "Hs4A10_Tps1UartGateway.elf",
             "servertype": "jlink",
             "serverpath": "${env:JLINK}/JLinkGDBServerCL.exe",
             "interface": "swd",
