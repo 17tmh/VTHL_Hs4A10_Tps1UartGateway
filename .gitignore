@@ -6,7 +6,7 @@ Build/
 .cortex-debug.peripherals.state.json
 
 # Comment out in release:
-*.map
-*.elf
-*.bin
-*.hex
+# *.map
+# *.elf
+# *.bin
+# *.hex
