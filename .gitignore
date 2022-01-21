@@ -4,6 +4,7 @@ Build/
 
 # Created when debugging whith VSCode, but emty...
 .cortex-debug.peripherals.state.json
+.cortex-debug.registers.state.json
 
 # Comment out in release:
 *.map
