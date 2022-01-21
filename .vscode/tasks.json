@@ -24,7 +24,7 @@
             "command": "JFlash.exe",
             "args": [
                 "-openprj\"${workspaceFolder}/jflash_stm32f427ig.jflash\"", // Open project
-                "-open\"${workspaceFolder}/Hs4A10TpsUart.hex\"", // Open data file
+                "-open\"${workspaceFolder}/Hs4A10_Tps1UartGateway.hex\"", // Open data file
                 "-auto", // Erases, programs and verifies target
                 "-startapp", // Starts target application
                 "-min", // Start JFlash minimized
