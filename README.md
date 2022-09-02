@@ -18,8 +18,12 @@ Terminal commands:
 VS Code tasks
 - make all
 - make clean
-- flash erasechip
-- flash auto
+- For JLink 5.10g
+  - flash erasechip 5.10g
+  - flash auto 5.10g
+- For JLink 7.70
+  - flash erasechip 7.70
+  - flash auto 7.70
 
 ## How to use
 
