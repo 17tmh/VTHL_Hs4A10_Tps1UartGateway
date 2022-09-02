@@ -19,11 +19,11 @@
             "command": "make clean"
         },
         {
-            "label": "flash auto",
+            "label": "flash auto 5.10g",
             "type": "shell",
             "command": "JFlash.exe",
             "args": [
-                "-openprj\"${workspaceFolder}/jflash_stm32f427ig.jflash\"", // Open project
+                "-openprj\"${workspaceFolder}/jflash5.10g_stm32f427ig.jflash\"", // Open project
                 "-open\"${workspaceFolder}/Hs4A10_Tps1UartGateway.hex\"", // Open data file
                 "-auto", // Erases, programs and verifies target
                 "-startapp", // Starts target application
@@ -32,11 +32,35 @@
             ]
         },
         {
-            "label": "flash erasechip",
+            "label": "flash erasechip 5.10g",
             "type": "shell",
             "command": "JFlash.exe",
             "args": [
-                "-openprj\"${workspaceFolder}/jflash_stm32f427ig.jflash\"", // Open project
+                "-openprj\"${workspaceFolder}/jflash5.10g_stm32f427ig.jflash\"", // Open project
+                "-erasechip", // Erases entire flash chip
+                "-min", // Start JFlash minimized
+                "-exit" // Terminate application aut
+            ]
+        },
+        {
+            "label": "flash auto 7.70",
+            "type": "shell",
+            "command": "JFlash.exe",
+            "args": [
+                "-openprj\"${workspaceFolder}/jflash7.70_stm32f427ig.jflash\"", // Open project
+                "-open\"${workspaceFolder}/Hs4A10_Tps1UartGateway.hex\"", // Open data file
+                "-auto", // Erases, programs and verifies target
+                "-startapp", // Starts target application
+                "-min", // Start JFlash minimized
+                "-exit" // Terminate application aut
+            ]
+        },
+        {
+            "label": "flash erasechip 7.70",
+            "type": "shell",
+            "command": "JFlash.exe",
+            "args": [
+                "-openprj\"${workspaceFolder}/jflash7.70_stm32f427ig.jflash\"", // Open project
                 "-erasechip", // Erases entire flash chip
                 "-min", // Start JFlash minimized
                 "-exit" // Terminate application aut
