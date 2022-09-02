@@ -1,7 +1,7 @@
 {
     "configurations": [
         {
-            "name": "Win32",
+            "name": "arm-none-eabi-gcc-10.2.1",
             "includePath": [
                 "${workspaceFolder}/**"
             ],
@@ -10,7 +10,43 @@
                 "UNICODE",
                 "_UNICODE"
             ],
-            "compilerPath": "${env:PORTABLEAPPS}/gcc-arm-none-eabi-10-2020-q4-major/bin/arm-none-eabi-gcc.exe",
+            "compilerPath": "${env:PORTABLEAPPS}/gcc-arm-none-eabi-10-2020-q4-major/bin/arm-none-eabi-gcc-10.2.1.exe",
+            "cStandard": "gnu11",
+            "intelliSenseMode": "windows-gcc-arm",
+            "compilerArgs": [
+                "-mcpu=cortex-m4",
+                "-mfpu=fpv4-sp-d16",
+                "-mfloat-abi=hard",
+                "-mthumb",
+                "-std=gnu11",
+                "-g3",
+                "-DSTM32F427xx",
+                "-DUSE_HAL_DRIVER",
+                "-DDEBUG",
+                "-ICore/Inc",
+                "-IDrivers/CMSIS/Include",
+                "-IDrivers/CMSIS/Device/ST/STM32F4xx/Include",
+                "-IDrivers/STM32F4xx_HAL_Driver/Inc",
+                "-IDrivers/STM32F4xx_HAL_Driver/Inc/Legacy",
+                "-O0",
+                "-ffunction-sections",
+                "-fdata-sections",
+                "-Wall",
+                "-fstack-usage",
+                "--specs=nano.specs"
+            ]
+        },
+        {
+            "name": "arm-none-eabi-gcc-7.3.1",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "${env:PORTABLEAPPS}/gcc-arm-none-eabi-7-2018-q2-update-win32/bin/arm-none-eabi-gcc-7.3.1.exe",
             "cStandard": "gnu11",
             "intelliSenseMode": "windows-gcc-arm",
             "compilerArgs": [

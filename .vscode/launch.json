@@ -5,7 +5,7 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "(gdb) Starten",
+            "name": "gdb 10.1.90",
             "type": "cortex-debug",
             "request": "launch",
             "executable": "Hs4A10_Tps1UartGateway.elf",
@@ -14,7 +14,7 @@
             "interface": "swd",
             "device": "STM32F427IG",
             "cwd": "${workspaceFolder}",
-            "gdbPath": "${env:PORTABLEAPPS}/gcc-arm-none-eabi-10-2020-q4-major/bin/arm-none-eabi-gdb.exe",
+            "gdbPath": "${env:PORTABLEAPPS}/gcc-arm-none-eabi-10-2020-q4-major/bin/arm-none-eabi-gdb-10.2.1.exe",
             "debuggerArgs": [],
             "breakAfterReset": true,
             "svdFile": "${workspaceFolder}/STM32F427.svd"

@@ -1,4 +1,5 @@
-VERSION := -10.2.1
+# VERSION := -7.3.1
+# VERSION := -10.2.1
 
 CC      := arm-none-eabi-gcc$(VERSION)
 AS      := arm-none-eabi-gcc$(VERSION) -x assembler-with-cpp

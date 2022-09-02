@@ -4,13 +4,19 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "make -j all",
+            "label": "make -j all VERSION=-10.2.1",
             "type": "shell",
-            "command": "make -j all",
+            "command": "make -j all VERSION=-10.2.1",
             "group": {
                 "kind": "build",
                 "isDefault": true
             },
+            "problemMatcher":"$gcc"
+        },
+        {
+            "label": "make -j all VERSION=-7.3.1",
+            "type": "shell",
+            "command": "make -j all VERSION=-7.3.1",
             "problemMatcher":"$gcc"
         },
         {
