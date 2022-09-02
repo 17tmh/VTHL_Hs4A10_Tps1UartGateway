@@ -1,5 +1,9 @@
-CC := arm-none-eabi-gcc
-AS := arm-none-eabi-gcc -x assembler-with-cpp
+VERSION := -10.2.1
+
+CC      := arm-none-eabi-gcc$(VERSION)
+AS      := arm-none-eabi-gcc$(VERSION) -x assembler-with-cpp
+OBJCOPY := arm-none-eabi-objcopy$(VERSION)
+SIZE    := arm-none-eabi-size$(VERSION)
 
 BUILDFOLDER := Build
 TARGET := Hs4A10_Tps1UartGateway
@@ -61,15 +65,15 @@ LDFLAGS =
 
 # Print size-information:
 size: $(TARGET).elf
-	arm-none-eabi-size -B $<
+	$(SIZE) -B $<
 
 # Make BIN-File
 $(TARGET).bin: $(TARGET).elf
-	arm-none-eabi-objcopy -O binary $< $@
+	$(OBJCOPY) -O binary $< $@
 
 # Make HEX-File (starting at 0x8000000)
 $(TARGET).hex: $(TARGET).elf
-	arm-none-eabi-objcopy -O ihex --set-start 0x8000000 $< $@
+	$(OBJCOPY) -O ihex --set-start 0x8000000 $< $@
 
 # Link ELF-File
 $(TARGET).elf: $(C_OBJECTS) $(ASM_OBJECTS)
