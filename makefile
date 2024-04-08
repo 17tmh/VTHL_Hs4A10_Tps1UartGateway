@@ -1,10 +1,9 @@
-# VERSION := -7.3.1
 # VERSION := -10.2.1
 
 CC      := arm-none-eabi-gcc$(VERSION)
 AS      := arm-none-eabi-gcc$(VERSION) -x assembler-with-cpp
-OBJCOPY := arm-none-eabi-objcopy$(VERSION)
-SIZE    := arm-none-eabi-size$(VERSION)
+OBJCOPY := arm-none-eabi-objcopy
+SIZE    := arm-none-eabi-size
 
 BUILDFOLDER := Build
 TARGET := Hs4A10_Tps1UartGateway
