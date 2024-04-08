@@ -4,18 +4,18 @@ This firmware turns STM32F427IG on HS4-A10 into a gateway between RS232 connecto
 
 ![missing](./images/20210511_164056.jpg)
 
-## Build
+## Build and flash
 
-For easiest use with VS Code please set the following environment variables and provide the executables.
+For easy integration with VS Code set the following environment variables and provide the executables.
 - Buildtools (make,...): `${env:PORTABLEAPPS}/msys64/usr/bin`
 - Toolchain (gcc, gdb, ...):  `${env:PORTABLEAPPS}/gcc-arm-none-eabi-10-2020-q4-major/bin`
-- Flashing (JFlash): `${env:JLINK}`
+- Flashing (JFlash): `${env:JLINKV510G}`
 
 Terminal commands:
-- make -j all
-- make clean
+- `make -j all`
+- `make clean`
 
-VS Code tasks
+Or use VS Code tasks
 - make all
 - make clean
 - For JLink 5.10g
